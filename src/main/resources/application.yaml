@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: ${jdbc:postgresql://dpg-d7sbl3pkh4rs73f9i940-a:5432/dictionary_db_vffq}
+    url: ${jdbc:postgresql://dpg-d7sbl3pkh4rs73f9i940-a/dictionary_db_vffq}
     username: ${postgres_users}
     password: ${cFH5bnMiwRFZhvwM0BjJKjIgOV7HoqTc}
 
