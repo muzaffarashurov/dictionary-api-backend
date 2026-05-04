@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/dictionary_db
-    username: postgres
-    password: postgres
+    url: ${postgresql://postgres_users:cFH5bnMiwRFZhvwM0BjJKjIgOV7HoqTc@dpg-d7sbl3pkh4rs73f9i940-a/dictionary_db_vffq}
+    username: ${postgres_users}
+    password: ${cFH5bnMiwRFZhvwM0BjJKjIgOV7HoqTc}
 
   jpa:
     hibernate:
@@ -13,7 +13,7 @@ spring:
         format-sql: true
 
 server:
-  port: 8080
+  port: ${PORT:8080}
 
 springdoc:
   api-docs:
