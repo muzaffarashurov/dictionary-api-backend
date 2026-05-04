@@ -1,8 +1,9 @@
 spring:
   datasource:
-    url: ${jdbc:postgresql://dpg-d7sbl3pkh4rs73f9i940-a/dictionary_db_vffq}
-    username: ${postgres_users}
-    password: ${cFH5bnMiwRFZhvwM0BjJKjIgOV7HoqTc}
+    url: jdbc:postgresql://dpg-d7sbl3pkh4rs73f9i940-a/dictionary_db_vffq
+    username: postgres_users
+    password: cFH5bnMiwRFZhvwM0BjJKjIgOV7HoqTc
+    driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
@@ -10,7 +11,7 @@ spring:
     show-sql: true
     properties:
       hibernate:
-        format-sql: true
+        format_sql: true
 
 server:
   port: ${PORT:8080}
